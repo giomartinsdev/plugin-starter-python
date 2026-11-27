@@ -37,7 +37,7 @@ printf '%s\n' \
 - O plugin nunca recebe o token do Discord. Devolve `Action[]` e o core executa.
 - `kv.get`/`kv.set` exigem a capability `kv`, aprovada por servidor.
 
-Veja [`PROTOCOL.md`](https://github.com/giomartinsdev/discord-plugin-platform/blob/main/PROTOCOL.md) para as regras completas.
+O spec completo do protocolo (`PROTOCOL.md`) fica no repositório da plataforma, `giomartinsdev/discord-plugin-platform` (privado).
 
 ## Esqueleto
 
